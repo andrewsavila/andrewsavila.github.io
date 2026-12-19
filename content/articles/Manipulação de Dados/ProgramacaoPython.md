@@ -86,7 +86,7 @@ Vamos descrever sucintamente o que o codigo faz
 
 * Faz a união de ambos arquivos baseado na chave 
 
-    Esse é uma união simples entre os dois arquivos( DataFrames ) usando algumas regrinhas basicas:
+    - Esse é uma união simples entre os dois arquivos( DataFrames ) usando algumas regrinhas basicas:
 
         - Estou explicitamente definindo o "left_on" e "right_one" para tomar consciência que existe essa opção e os nomes das colunas poderiam ser um pouco diferentes.
 

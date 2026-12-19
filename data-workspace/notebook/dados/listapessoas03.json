@@ -1,0 +1,92 @@
+[
+  {
+    "codigo": 1,
+    "nome": "João Silva",
+    "peso": 78.5,
+    "idade": 34,
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 2,
+    "nome": "Maria Oliveira",
+    "peso": 62.3,
+    "idade": 29,
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 3,
+    "nome": "Carlos Pereira",
+    "peso": 85.0,
+    "idade": 41,
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 4,
+    "nome": "Ana Costa",
+    "peso": 55.8,
+    "idade": 26,
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 5,
+    "nome": "Pedro Santos",
+    "peso": 92.1,
+    "idade": 38,
+    "cidade": "Porto Alegre",
+    "estado": "RS",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 6,
+    "nome": "Fernanda Lima",
+    "peso": 60.4,
+    "idade": 31,
+    "cidade": "Florianópolis",
+    "estado": "SC",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 7,
+    "nome": "Ricardo Almeida",
+    "peso": 88.9,
+    "idade": 45,
+    "cidade": "Campinas",
+    "estado": "SP",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 8,
+    "nome": "Juliana Rocha",
+    "peso": 57.2,
+    "idade": 27,
+    "cidade": "Goiânia",
+    "estado": "GO",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 9,
+    "nome": "Marcos Vinícius",
+    "peso": 81.6,
+    "idade": 36,
+    "cidade": "Salvador",
+    "estado": "BA",
+    "pais": "Brasil"
+  },
+  {
+    "codigo": 10,
+    "nome": "Patrícia Nogueira",
+    "peso": 64.9,
+    "idade": 33,
+    "cidade": "Recife",
+    "estado": "PE",
+    "pais": "Brasil"
+  }
+]

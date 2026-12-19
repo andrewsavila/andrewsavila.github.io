@@ -18,6 +18,9 @@ ARTICLE_SAVE_AS = '{category}/{slug}.html'
 TIMEZONE = 'America/Sao_Paulo'
 DEFAULT_LANG = 'pt_br'
 
+# Essa configuração é necessaria para o ajuste da index.html 
+THEME_TEMPLATES_OVERRIDES = ['templates']
+
 THEME = 'themes/elegant'
 
 PYGMENTS_STYLE = 'monokai'
