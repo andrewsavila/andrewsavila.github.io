@@ -29,4 +29,4 @@ Summary: O que acontece entre a minha pergunta e a resposta da IA, e por que ela
 #### Ligações
 
 - *depende de* → **[Contexto]({filename}contexto.md):** é o que aproxima o "provável" do "correto" para o meu caso.
-- *permite* → **Ferramentas:** com elas, o modelo passa a buscar de verdade, em bancos, arquivos ou na internet.
+- *permite* → **[Ferramentas]({filename}ferramentas.md):** com elas, o modelo passa a buscar de verdade, em bancos, arquivos ou na internet.
