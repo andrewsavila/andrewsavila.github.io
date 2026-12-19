@@ -31,4 +31,4 @@ Summary: Como a IA conhece e age fora do texto, e por que o limite de verdade es
 
 - *depende de* → **[Modelo de linguagem]({filename}modelo-de-linguagem.md):** é ele que decide qual ferramenta pedir, e pode escolher errado.
 - *aparece também em* → **[Contexto]({filename}contexto.md):** todo resultado de ferramenta ocupa espaço nele.
-- *permite* → **Agente:** a IA que usa ferramentas em sequência até chegar a um objetivo.
+- *permite* → **[Agente]({filename}agente.md):** a IA que usa ferramentas em sequência até chegar a um objetivo.
