@@ -31,6 +31,24 @@ Para abrir o site em http://localhost:8080, atualizando a cada alteração salva
 npx quartz build --serve --port 8080
 ```
 
+## Publicar
+
+Primeiro, guardar as alterações na `master`:
+
+```bash
+git add content
+git commit -m "Descreva a mudança"
+git push origin master
+```
+
+Depois, enviar o site para polyglotdata.com:
+
+```bash
+./publicar.sh
+```
+
+Para só ver o que mudaria, sem publicar: `./publicar.sh --teste`.
+
 ## Configuração
 
 Título, cores, idioma e recursos ficam em `quartz.config.yaml`.

@@ -7,10 +7,3 @@ quartz/cli/tui/dist/
 tsconfig.tsbuildinfo
 .obsidian
 private/
-
-# Restos do Pelican ainda na pasta, até a limpeza final
-.vcntEst/
-.venv/
-output/
-__pycache__
-themes/elegant
