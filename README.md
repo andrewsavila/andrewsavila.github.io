@@ -1,54 +1,40 @@
-## Contextos de Trabalho
+# PolyglotData: mapa de conceitos
 
-Foram criados dois contextos de trabalhos com ambiente virtual. O primeiro é para a manutenção do site como um todo gerenciado pelo Pelican, o seguindo é um ambiente de desenvolvimento utilizado como exemplo. Segue abaixo as descriçãoes de cada um deles:
+Base pessoal de conceitos de tecnologia, publicada em polyglotdata.com com o [Quartz](https://quartz.jzhao.xyz).
 
-### Ambiente Virtual para atualização dos textos gerenciados pelo Pelican
+## Escrever
 
-Para se publicar uma alteração Seguir A seguintes Indicações
+As páginas ficam em `content/`, uma por conceito. A inicial é `content/index.md`. Cada página começa assim:
 
-No caso se o VsCode não estiver configurado com o ambiente virtual ativo ative o mesmo
-```bash 
-source .vcntEst/bin/activate
+```markdown
+---
+title: "Nome do conceito"
+date: 2026-12-25
+description: "Uma frase que resume a página"
+tags: ["ia", "dados"]
+---
 ```
 
+Para ligar uma página a outra: `[Contexto](contexto.md)`. O mapa e a lista de quem aponta para a página são montados sozinhos.
 
-### Código Pelican
+## Ver no computador
 
-Para não confundir o processo de atualização de dados, nosso projeto irá atualizar todos ajustes na master, para manter o histórico de atualizações
-Como estou trabalhando sozinho nesse projeto, por algum motivo podem ocorrer conflitos entre a master local e a remota, para isso posso usar o comando descrito abaixo com um `--force`. Ele aplica tudo o que esta localmente na master, descartando o que está la.
+Requer Node 22.22 ou mais novo. Na primeira vez, ou depois de baixar o projeto de novo:
 
 ```bash
-git add .
-git commit -m "Atualiza conteúdo Pelican"
-git push origin master
-
-# git push origin master --force
+npm ci
 ```
 
-### Tendo Feito os ajustes iremos gerar o HTML ( Será gerada na pasta output)
+Para abrir o site em http://localhost:8080, atualizando a cada alteração salva:
 
 ```bash
-rm -rf output cache __pycache__
+npx quartz build --serve --port 8080
 ```
 
-Agora temos um ponto importante enquanto estiver desenvolvendo e validando localmente. 
-Você deverá publicar usando o seguinte commando, estou colocando o pelicanconf.py explicitamente, mas não é obrigatório, o objetivo é a clareza do que esta ocorrendo:
+## Configuração
 
-```bash
-pelican content -s pelicanconf.py
-```
+Título, cores, idioma e recursos ficam em `quartz.config.yaml`.
 
-Se for Gerar uma versão para ser publicada em produção, dai terá que usar o comando abaixo, com os adendos registrados em publishconf.py:
+## Histórico
 
-```bash
-pelican content -s publishconf.py
-```
-
-Nosso exemplo de trabalho está seguindo as boas práticas, que configura a branch gh-pages como nossa branch de publicação. Os comandos abaixo estão gerando o conteudo dentro dessa branch e finalmente publicando o conteúdo ajustado em produção
-
-### Publicar site
-
-```bash
-ghp-import output -b gh-pages
-git push origin gh-pages
-```
+A versão anterior do site, feita com Pelican, está no histórico do Git e no arquivo morto.
