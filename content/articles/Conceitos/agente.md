@@ -33,3 +33,4 @@ Summary: Quando a IA recebe um objetivo e decide os passos, e quando um script a
 - *depende de* → **[Ferramentas]({filename}ferramentas.md):** sem elas, ele não tem como ver o resultado de cada passo.
 - *depende de* → **[Contexto]({filename}contexto.md):** é onde os resultados se acumulam, e ele tem limite.
 - *aparece também em* → **[Idempotência]({filename}idempotencia.md):** o agente pode repetir uma ação, e repetir não deveria causar estrago.
+- *aparece também em* → **[Avaliação]({filename}avaliacao.md):** mostra quanta autonomia já dá para confiar a ele.

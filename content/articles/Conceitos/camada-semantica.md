@@ -32,3 +32,4 @@ Summary: A regra de cada número definida e calculada em um só lugar, para todo
 - *permite* → **[Agente]({filename}agente.md):** responder perguntas sobre dados com a regra oficial.
 - *aparece também em* → **[Contexto]({filename}contexto.md):** a regra oficial é uma das informações que a IA precisa ter à vista.
 - *aparece também em* → **[Memória]({filename}memoria.md):** a memória anota a regra, e a camada é a fonte para conferir.
+- *aparece também em* → **[Avaliação]({filename}avaliacao.md):** confere se a camada calcula certo e se a IA a usa bem.
