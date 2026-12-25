@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>PolyglotData</title>
+      <link>https://polyglotdata.com</link>
+      <description>Últimas 10 notas on PolyglotData</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Avaliação</title>
+    <link>https://polyglotdata.com/avaliacao</link>
+    <guid>https://polyglotdata.com/avaliacao</guid>
+    <description><![CDATA[ Como saber se dá para confiar nas respostas da IA sem conferir uma por uma ]]></description>
+    <pubDate>Fri, 25 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Camada semântica</title>
+    <link>https://polyglotdata.com/camada-semantica</link>
+    <guid>https://polyglotdata.com/camada-semantica</guid>
+    <description><![CDATA[ A regra de cada número definida e calculada em um só lugar, para todos os relatórios e para a IA ]]></description>
+    <pubDate>Fri, 25 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Conceitos de IA na era atual</title>
+    <link>https://polyglotdata.com/</link>
+    <guid>https://polyglotdata.com/</guid>
+    <description><![CDATA[ Página de entrada: como os conceitos se encaixam para dar autonomia a quem precisa dos dados ]]></description>
+    <pubDate>Fri, 25 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Agente</title>
+    <link>https://polyglotdata.com/agente</link>
+    <guid>https://polyglotdata.com/agente</guid>
+    <description><![CDATA[ Quando a IA recebe um objetivo e decide os passos, e quando um script ainda é a melhor escolha ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Contexto</title>
+    <link>https://polyglotdata.com/contexto</link>
+    <guid>https://polyglotdata.com/contexto</guid>
+    <description><![CDATA[ Tudo o que a IA tem à vista para responder, e como usar isso melhor no dia a dia ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Ferramentas</title>
+    <link>https://polyglotdata.com/ferramentas</link>
+    <guid>https://polyglotdata.com/ferramentas</guid>
+    <description><![CDATA[ Como a IA conhece e age fora do texto, e por que o limite de verdade está na permissão ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Idempotência</title>
+    <link>https://polyglotdata.com/idempotencia</link>
+    <guid>https://polyglotdata.com/idempotencia</guid>
+    <description><![CDATA[ Por que uma carga precisa poder ser repetida sem mudar o resultado, e onde o UPSERT não basta ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Memória</title>
+    <link>https://polyglotdata.com/memoria</link>
+    <guid>https://polyglotdata.com/memoria</guid>
+    <description><![CDATA[ O que vale a pena a IA guardar de um trabalho para o outro, e como se proteger do que envelheceu ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>Modelo de linguagem</title>
+    <link>https://polyglotdata.com/modelo-de-linguagem</link>
+    <guid>https://polyglotdata.com/modelo-de-linguagem</guid>
+    <description><![CDATA[ O que acontece entre a minha pergunta e a resposta da IA, e por que ela pode errar com tanta segurança ]]></description>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
+    <title>dados</title>
+    <link>https://polyglotdata.com/tags/dados</link>
+    <guid>https://polyglotdata.com/tags/dados</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 21:37:48 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
