@@ -30,4 +30,4 @@ Summary: Tudo o que a IA tem à vista para responder, e como usar isso melhor no
 
 - *aparece também em* → **[Modelo de linguagem]({filename}modelo-de-linguagem.md):** explica por que o contexto pesa tanto: o que falta, o modelo preenche com o mais provável.
 - *permite* → **[Memória]({filename}memoria.md):** guarda o aprendizado de um projeto para usar em outro.
-- *aparece também em* → **Camada semântica:** registra o significado e a regra de cada número em um só lugar.
+- *aparece também em* → **[Camada semântica]({filename}camada-semantica.md):** registra o significado e a regra de cada número em um só lugar.

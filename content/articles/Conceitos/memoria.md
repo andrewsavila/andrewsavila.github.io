@@ -31,4 +31,4 @@ Summary: O que vale a pena a IA guardar de um trabalho para o outro, e como se p
 
 - *depende de* → **[Contexto]({filename}contexto.md):** a memória só ajuda quando volta para ele.
 - *permite* → **[Agente]({filename}agente.md):** começar um trabalho sem partir do zero.
-- *aparece também em* → **Camada semântica:** é onde a regra fica oficial, para pessoas e IA.
+- *aparece também em* → **[Camada semântica]({filename}camada-semantica.md):** é onde a regra fica oficial, para pessoas e IA.
