@@ -19,6 +19,7 @@ tags: ["ia", "dados"]
 
 - **[Ferramentas](ferramentas.md):** permitem consultar e fazer, em vez de só escrever.
 - **[MCP](mcp.md):** padroniza a ligação entre as aplicações de IA e essas ferramentas.
+- **[Skill](skill.md):** guarda o modo de fazer uma tarefa, para não explicar tudo de novo.
 - **[Agente](agente.md):** recebe um objetivo e decide os passos, usando as ferramentas.
 - **[Idempotência](idempotencia.md):** permite repetir um passo sem causar estrago.
 

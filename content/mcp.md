@@ -49,7 +49,7 @@ Nem toda aplicação suporta os três. Ferramenta é o mais comum, então o esse
 
 **Um exemplo:** a IA tem acesso ao dicionário, à camada semântica e a uma ferramenta que executa SQL direto nas tabelas. Alguém pede a receita líquida de outubro, e ela pega o atalho: monta o SQL por dedução e ignora a regra oficial. Para evitar isso:
 
-- **Orientar:** uma instrução, que pode ser uma skill, diz para buscar primeiro a métrica oficial e avisar quando ela não existir.
+- **Orientar:** uma instrução, que pode ser uma [skill](skill.md), diz para buscar primeiro a métrica oficial e avisar quando ela não existir.
 - **Limitar:** onde só vale o número oficial, não oferecer o SQL direto. A instrução reduz o atalho; a falta de acesso o impede.
 - **Mostrar:** a resposta diz de onde veio o número.
 
