@@ -12,6 +12,12 @@
     <description><![CDATA[ O que cada campo significa, para pessoas e IA não precisarem adivinhar pelo nome ]]></description>
     <pubDate>Sat, 26 Dec 2026 03:00:00 GMT</pubDate>
   </item><item>
+    <title>MCP</title>
+    <link>https://polyglotdata.com/mcp</link>
+    <guid>https://polyglotdata.com/mcp</guid>
+    <description><![CDATA[ Um padrão para ligar aplicações de IA a ferramentas e dados, sem uma integração para cada par ]]></description>
+    <pubDate>Sat, 26 Dec 2026 03:00:00 GMT</pubDate>
+  </item><item>
     <title>Avaliação</title>
     <link>https://polyglotdata.com/avaliacao</link>
     <guid>https://polyglotdata.com/avaliacao</guid>
@@ -58,12 +64,6 @@
     <link>https://polyglotdata.com/memoria</link>
     <guid>https://polyglotdata.com/memoria</guid>
     <description><![CDATA[ O que vale a pena a IA guardar de um trabalho para o outro, e como se proteger do que envelheceu ]]></description>
-    <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
-  </item><item>
-    <title>Modelo de linguagem</title>
-    <link>https://polyglotdata.com/modelo-de-linguagem</link>
-    <guid>https://polyglotdata.com/modelo-de-linguagem</guid>
-    <description><![CDATA[ O que acontece entre a minha pergunta e a resposta da IA, e por que ela pode errar com tanta segurança ]]></description>
     <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
   </item>
     </channel>
