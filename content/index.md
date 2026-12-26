@@ -23,6 +23,7 @@ tags: ["ia", "dados"]
 
 **Como confiar no resultado**
 
+- **[Dicionário de dados](dicionario-de-dados.md):** diz o que cada campo significa, para a IA não adivinhar pelo nome.
 - **[Camada semântica](camada-semantica.md):** calcula a regra oficial de cada número em um só lugar.
 - **[Avaliação](avaliacao.md):** mede o quanto a IA acerta, antes de liberar e durante o uso.
 
