@@ -18,6 +18,7 @@ tags: ["ia", "dados"]
 **Como a IA age**
 
 - **[Ferramentas](ferramentas.md):** permitem consultar e fazer, em vez de só escrever.
+- **[MCP](mcp.md):** padroniza a ligação entre as aplicações de IA e essas ferramentas.
 - **[Agente](agente.md):** recebe um objetivo e decide os passos, usando as ferramentas.
 - **[Idempotência](idempotencia.md):** permite repetir um passo sem causar estrago.
 

@@ -14,7 +14,7 @@ tags: ["ia"]
 - Para escrever certo, ela precisa conhecer o meu ambiente. O dicionário de dados chega pelo contexto: eu informo, ou ela consulta com uma ferramenta.
 - Um comando escrito não altera o banco. Só a execução pode alterar.
 - Ela só alcança o que as ferramentas e as permissões deixam.
-- **MCP** é um padrão para conectar ferramentas à IA, para não criar uma integração diferente em cada caso.
+- **[MCP](mcp.md)** é um padrão para conectar ferramentas à IA, para não criar uma integração diferente em cada caso.
 
 #### No dia a dia
 
@@ -29,3 +29,4 @@ tags: ["ia"]
 - *depende de* → **[Modelo de linguagem](modelo-de-linguagem.md):** é ele que decide qual ferramenta pedir, e pode escolher errado.
 - *aparece também em* → **[Contexto](contexto.md):** todo resultado de ferramenta ocupa espaço nele.
 - *permite* → **[Agente](agente.md):** a IA que usa ferramentas em sequência até chegar a um objetivo.
+- *permite* → **[MCP](mcp.md):** oferecer a mesma ferramenta a várias aplicações de IA.
