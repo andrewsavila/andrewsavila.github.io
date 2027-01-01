@@ -31,3 +31,4 @@ tags: ["ia", "dados"]
 - *aparece também em* → **[Contexto](contexto.md):** é uma das informações que a IA precisa ter à vista.
 - *aparece também em* → **[Ferramentas](ferramentas.md):** a IA pode consultá-lo antes de escrever a consulta.
 - *aparece também em* → **[Memória](memoria.md):** o aprendizado que serve para todos vai para o dicionário.
+- *aparece também em* → **[Linhagem de dados](linhagem-de-dados.md):** mostra de onde o campo veio e quem o usa.

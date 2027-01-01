@@ -27,6 +27,7 @@ tags: ["ia", "dados"]
 
 - **[Dicionário de dados](dicionario-de-dados.md):** diz o que cada campo significa, para a IA não adivinhar pelo nome.
 - **[Camada semântica](camada-semantica.md):** calcula a regra oficial de cada número em um só lugar.
+- **[Linhagem de dados](linhagem-de-dados.md):** mostra de onde o dado veio e o que depende dele.
 - **[Avaliação](avaliacao.md):** mede o quanto a IA acerta, antes de liberar e durante o uso.
 
 #### Um pedido, do começo ao fim

@@ -56,3 +56,4 @@ Quem pede "receita líquida por UF" não reescreve a regra: a ferramenta monta a
 - *aparece também em* → **[Contexto](contexto.md):** a regra oficial é uma das informações que a IA precisa ter à vista.
 - *aparece também em* → **[Memória](memoria.md):** a memória anota a regra, e a camada é a fonte para conferir.
 - *aparece também em* → **[Avaliação](avaliacao.md):** confere se a camada calcula certo e se a IA a usa bem.
+- *aparece também em* → **[Linhagem de dados](linhagem-de-dados.md):** mostra o que chega à camada e quais relatórios dependem dela.
