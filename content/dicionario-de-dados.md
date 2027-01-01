@@ -32,3 +32,4 @@ tags: ["ia", "dados"]
 - *aparece também em* → **[Ferramentas](ferramentas.md):** a IA pode consultá-lo antes de escrever a consulta.
 - *aparece também em* → **[Memória](memoria.md):** o aprendizado que serve para todos vai para o dicionário.
 - *aparece também em* → **[Linhagem de dados](linhagem-de-dados.md):** mostra de onde o campo veio e quem o usa.
+- *permite* → **[Qualidade de dados](qualidade-de-dados.md):** os valores possíveis de cada campo viram testes.

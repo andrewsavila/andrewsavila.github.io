@@ -34,3 +34,4 @@ tags: ["dados", "ia"]
 - *depende de* → **Chave única:** sem ela, não há como saber se a linha já existe.
 - *permite* → **Reprocessamento:** rodar de novo sem medo, depois de uma falha ou correção.
 - *aparece também em* → **[Agente](agente.md):** ele pode repetir uma ação por conta própria.
+- *permite* → **[Qualidade de dados](qualidade-de-dados.md):** corrigir e recarregar sem duplicar.

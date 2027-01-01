@@ -64,3 +64,4 @@ receita_mensal.receita_liquida
 - *aparece também em* → **[Camada semântica](camada-semantica.md):** é uma das etapas do caminho, a que calcula a regra oficial.
 - *aparece também em* → **[Contexto](contexto.md):** com a linhagem à vista, a IA sabe onde procurar a causa, sem supor o caminho.
 - *aparece também em* → **[Ferramentas](ferramentas.md):** a IA pode consultar a linhagem antes de sugerir uma mudança.
+- *aparece também em* → **[Qualidade de dados](qualidade-de-dados.md):** diz se o valor está bom; a linhagem mostra onde ele se perdeu.
